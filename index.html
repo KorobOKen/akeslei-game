@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акеслей - Игра на выживание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-ui">
+            <div class="ui-left">
+                <div class="time-display">Время: <span id="timeDisplay">0</span>с</div>
+            </div>
+            <div class="ui-right">
+                <div class="score-display">Очки: <span id="scoreDisplay">0</span></div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div id="startScreen" class="screen-overlay">
+            <div class="screen-content">
+                <h1>Акеслей</h1>
+                <p>Уворачивайтесь от Куизни и их щупалец!</p>
+                <div class="controls-info">
+                    <p><strong>Управление:</strong></p>
+                    <p>🖥️ Стрелки клавиатуры / WASD</p>
+                    <p>📱 Свайпы на экране</p>
+                    <p>💰 Касайтесь караванов для получения очков</p>
+                    <p>⚠️ Щупальца замедляют и притягивают к краю</p>
+                </div>
+                <button id="startButton" class="btn btn--primary">Начать игру</button>
+            </div>
+        </div>
+        
+        <div id="gameOverScreen" class="screen-overlay hidden">
+            <div class="screen-content">
+                <h1>Игра окончена</h1>
+                <p id="gameOverMessage">Акеслея вытащил из дома враг</p>
+                <div id="finalStats">
+                    <p>Время выживания: <span id="finalTime">0</span>с</p>
+                    <p>Набрано очков: <span id="finalScore">0</span></p>
+                </div>
+                <button id="restartButton" class="btn btn--primary">Начать заново</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
