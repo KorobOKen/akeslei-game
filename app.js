@@ -210,7 +210,7 @@ class Kuiznya {
         const distance = Math.sqrt(dx * dx + dy * dy);
         
         if (distance > 0) {
-            const pullForce = 1.7;
+            const pullForce = 2.0;
             akeslei.x += (dx / distance) * pullForce;
             akeslei.y += (dy / distance) * pullForce;
         }
@@ -254,7 +254,7 @@ class AkeseleiGame {
             kuiznyaSizes: [30, 40, 50, 60], // УВЕЛИЧЕННЫЕ размеры
             initialSpeed: 1.2,
             speedIncrement: 0.2,
-            pushForce: 1.5
+            pushForce: 2.0
         };
         
         this.gameState = 'start';
